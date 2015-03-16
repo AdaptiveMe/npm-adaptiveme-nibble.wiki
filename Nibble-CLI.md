@@ -1,4 +1,3 @@
-```
 usage: Nibble [-a <version>] [-d <id>] [-h] [-l <type>] [-p <uri>] [-v] [-w <boolean>]
 Parameters:
  -a,--api <version>       Adaptive API level to emulate. *EXPERIMENTAL*
@@ -13,4 +12,3 @@ Parameters:
  -v,--version             Print the version information and exit.
  -w,--watcher <boolean>   Watch local resources and reload emulator on changes.
                           Default: false
-```
