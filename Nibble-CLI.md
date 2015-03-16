@@ -1,3 +1,6 @@
+# Command Line Interface
+
+### Command Line Parameters
 ```bash 
 usage: Nibble [-a <version>] [-d <id>] [-h] [-l <type>] [-p <uri>] [-v] [-w <boolean>]
 Parameters:
