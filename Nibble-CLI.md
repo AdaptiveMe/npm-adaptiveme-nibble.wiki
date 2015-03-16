@@ -1,6 +1,7 @@
+```bash 
 usage: Nibble [-a <version>] [-d <id>] [-h] [-l <type>] [-p <uri>] [-v] [-w <boolean>]
 Parameters:
- -a,--api <version>       Adaptive API level to emulate. *EXPERIMENTAL*
+ -a,--api <version>       Adaptive API level to emulate.
                           Default: 2.2.0
  -d,--device <id>         Launch emulator with given device id (id retrieved from --list option).
                           Default: Will launch a cool smartphone.
@@ -12,3 +13,4 @@ Parameters:
  -v,--version             Print the version information and exit.
  -w,--watcher <boolean>   Watch local resources and reload emulator on changes.
                           Default: false
+```
